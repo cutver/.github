@@ -1,5 +1,8 @@
 # .github
 
-This repository contains the default health files, organization profile, and community assets for the [Cutver](https://github.com/cutver) organization.
+This repository contains the default health files, organization profile, governance policy, and community templates for the [Cutver](https://github.com/cutver) organization.
 
-- The organization landing page is located at [`profile/README.md`](profile/README.md).
+- Organization landing page: [`profile/README.md`](profile/README.md)
+- Ecosystem governance: [`GOVERNANCE.md`](GOVERNANCE.md)
+- Default pull request template: [`.github/PULL_REQUEST_TEMPLATE.md`](.github/PULL_REQUEST_TEMPLATE.md)
+- Default issue templates: [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/)
