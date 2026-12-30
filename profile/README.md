@@ -51,4 +51,13 @@ For manual two-phase release workflows (`workflow_dispatch`), install the CLI wi
 - run: cutver release bump auto --defer-publish
 ```
 
+## Contact
+
+| Purpose | Address |
+| :--- | :--- |
+| General inquiries | `hello@cutver.dev` |
+| Security reports | `security@cutver.dev` (or [GitHub Security Advisory](https://github.com/cutver/cutver/security/advisories/new)) |
+| Code of conduct | `conduct@cutver.dev` |
+| Legal and licensing | `legal@cutver.dev` |
+
 Full guides, CLI references, and configuration specs live at [cutver.dev](https://cutver.dev) and [cutver/cutver](https://github.com/cutver/cutver).
