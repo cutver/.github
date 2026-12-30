@@ -68,6 +68,8 @@ A maintainer may immediately revert a registry entry or yank a release if a bina
 
 ## Security and conduct
 
-Report vulnerabilities privately through the [GitHub Security Advisory form](https://github.com/cutver/cutver/security/advisories/new) described in [SECURITY.md](https://github.com/cutver/cutver/blob/main/SECURITY.md). Do not open public issues or pull requests for undisclosed security defects.
+Report vulnerabilities privately through the [GitHub Security Advisory form](https://github.com/cutver/cutver/security/advisories/new) described in [SECURITY.md](https://github.com/cutver/cutver/blob/main/SECURITY.md), or email `security@cutver.dev` if you cannot use the form. Do not open public issues or pull requests for undisclosed security defects.
 
-All participants across issues, pull requests, and reviews are expected to keep feedback technical, factual, and respectful. Critique ideas, designs, and diffs directly without attacking people. Maintainers may lock threads, remove abusive comments, or restrict access for repeated violations.
+All participants across issues, pull requests, and reviews are expected to keep feedback technical, factual, and respectful. Critique ideas, designs, and diffs directly without attacking people. Maintainers may lock threads, remove abusive comments, or restrict access for repeated violations. Report conduct concerns privately to `conduct@cutver.dev`.
+
+For general organization inquiries email `hello@cutver.dev`; for legal or licensing inquiries email `legal@cutver.dev`.
